@@ -1,0 +1,54 @@
+```
+# Dependencies
+node_modules/
+.pnpm-store/
+pnpm-debug.log
+
+# Build outputs
+dist/
+build/
+coverage/
+.nyc_output/
+
+# TypeScript
+*.tsbuildinfo
+.next/
+.nuxt/
+
+# Environment variables
+.env.local
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE specific
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Package manager
+pnpm-lock.yaml
+.yarn/
+.yarnrc
+
+# Runtime data
+*.pid
+*.seed
+*.pid.lock
+
+# Debug
+debug.log
+*.trace
+
+# Testing
+coverage/
+.nyc_output/
+istanbul/
+```
